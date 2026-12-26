@@ -13,15 +13,17 @@
 
 ### About me
 
-<a href="https://josephantony.dev/"><img align="right" width="300" src="https://media.giphy.com/media/5NE2L7vdWZ9V39Sjq8/giphy.gif" alt="Anime character writing code on a laptop" /></a>
+<p align="center">
+  <a href="https://josephantony.dev/sobre-mi/"><img width="500" src="assets/about.svg" alt="José Antonio Pinto Aguilar, Software Engineer from Chiapas, México. Lead developer of DeskIA at Melius Services and co-founder of Axolotl Software Dev. 1st place national and 2nd place international at Vara hackathons, 30 certifications, 23 projects." /></a>
+  <a href="https://josephantony.dev/"><img width="335" src="https://media.giphy.com/media/5NE2L7vdWZ9V39Sjq8/giphy.gif" alt="Anime character writing code on a laptop" /></a>
+</p>
 
-- 🏨 Lead developer of [DeskIA](https://josephantony.dev/proyectos/deskia/) at **Melius Services**
-- 🦎 Co-founder of [Axolotl Software Dev](https://josephantony.dev/proyectos/asd/)
-- 🏆 **1st place** national and **2nd place** international at Vara hackathons
-- 📜 [30 certifications](https://josephantony.dev/certificaciones/) from AWS, Cisco and Alura
-- 🐉 Goku is my #1 on [Topáurea](https://topaurea.josephantony.dev/), my app for ranking favorites
-
-<br clear="both">
+<p align="center">
+  🏨 <a href="https://josephantony.dev/proyectos/deskia/">DeskIA</a> &nbsp;·&nbsp;
+  🦎 <a href="https://josephantony.dev/proyectos/asd/">Axolotl Software Dev</a> &nbsp;·&nbsp;
+  📜 <a href="https://josephantony.dev/certificaciones/">Certifications</a> &nbsp;·&nbsp;
+  🐉 <a href="https://topaurea.josephantony.dev/">Goku is my #1 on Topáurea</a>
+</p>
 
 ### Tech stack
 
