@@ -14,15 +14,14 @@
 ### About me
 
 <p align="center">
-  <a href="https://josephantony.dev/sobre-mi/"><img width="500" src="assets/about.svg" alt="José Antonio Pinto Aguilar, Software Engineer from Chiapas, México. Lead developer of DeskIA at Melius Services and co-founder of Axolotl Software Dev. 1st place national and 2nd place international at Vara hackathons, 30 certifications, 23 projects." /></a>
+  <a href="https://josephantony.dev/sobre-mi/"><img width="500" src="assets/about.svg" alt="José Antonio Pinto Aguilar, Software Engineer from Chiapas, México. Lead developer of DeskIA at Melius Services and co-founder of Axolotl Software Dev. 1st place national and 2nd place international at Vara hackathons, 30+ certifications, 23+ projects." /></a>
   <a href="https://josephantony.dev/"><img width="335" src="https://media.giphy.com/media/5NE2L7vdWZ9V39Sjq8/giphy.gif" alt="Anime character writing code on a laptop" /></a>
 </p>
 
 <p align="center">
   🏨 <a href="https://josephantony.dev/proyectos/deskia/">DeskIA</a> &nbsp;·&nbsp;
   🦎 <a href="https://josephantony.dev/proyectos/asd/">Axolotl Software Dev</a> &nbsp;·&nbsp;
-  📜 <a href="https://josephantony.dev/certificaciones/">Certifications</a> &nbsp;·&nbsp;
-  🐉 <a href="https://topaurea.josephantony.dev/">Goku is my #1 on Topáurea</a>
+  📜 <a href="https://josephantony.dev/certificaciones/">Certifications</a>
 </p>
 
 ### Tech stack
@@ -70,7 +69,7 @@
   </tr>
 </table>
 
-<p align="center"><a href="https://josephantony.dev/proyectos/"><b>See all 23 projects →</b></a></p>
+<p align="center"><a href="https://josephantony.dev/proyectos/"><b>See all 23+ projects →</b></a></p>
 
 ### Contribution Snake
 

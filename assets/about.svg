@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 251" width="500" height="251" role="img" aria-labelledby="t d">
   <title id="t">José Antonio Pinto Aguilar, Software Engineer</title>
-  <desc id="d">Lead developer of DeskIA at Melius Services. Co-founder of Axolotl Software Dev. First place national and second place international at Vara hackathons. 30 certifications.</desc>
+  <desc id="d">Lead developer of DeskIA at Melius Services. Co-founder of Axolotl Software Dev. First place national and second place international at Vara hackathons. More than 30 certifications.</desc>
   <defs>
     <pattern id="dots" width="11" height="11" patternUnits="userSpaceOnUse"><circle cx="5.5" cy="5.5" r="1.5" fill="#63efd1"/></pattern>
     <radialGradient id="fade"><stop offset="0" stop-color="#fff" stop-opacity=".5"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
@@ -38,6 +38,6 @@
 
   <g class="in" style="animation-delay:1s"><g class="chip" transform="translate(22 171)"><rect width="106" height="60" rx="9"/><text x="53" y="28" text-anchor="middle" class="big">1st</text><text x="53" y="46" text-anchor="middle" class="label">hackathon MX</text></g></g>
   <g class="in" style="animation-delay:1.15s"><g class="chip" transform="translate(138 171)"><rect width="106" height="60" rx="9"/><text x="53" y="28" text-anchor="middle" class="big">2nd</text><text x="53" y="46" text-anchor="middle" class="label">hackathon int’l</text></g></g>
-  <g class="in" style="animation-delay:1.3s"><g class="chip" transform="translate(254 171)"><rect width="106" height="60" rx="9"/><text x="53" y="28" text-anchor="middle" class="big">30</text><text x="53" y="46" text-anchor="middle" class="label">certifications</text></g></g>
-  <g class="in" style="animation-delay:1.45s"><g class="chip" transform="translate(370 171)"><rect width="106" height="60" rx="9"/><text x="53" y="28" text-anchor="middle" class="big">23</text><text x="53" y="46" text-anchor="middle" class="label">projects</text></g></g>
+  <g class="in" style="animation-delay:1.3s"><g class="chip" transform="translate(254 171)"><rect width="106" height="60" rx="9"/><text x="53" y="28" text-anchor="middle" class="big">30+</text><text x="53" y="46" text-anchor="middle" class="label">certifications</text></g></g>
+  <g class="in" style="animation-delay:1.45s"><g class="chip" transform="translate(370 171)"><rect width="106" height="60" rx="9"/><text x="53" y="28" text-anchor="middle" class="big">23+</text><text x="53" y="46" text-anchor="middle" class="label">projects</text></g></g>
 </svg>
